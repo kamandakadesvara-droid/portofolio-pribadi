@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nama Anda — Web Developer</title>
+<meta name="description" content="Portofolio pribadi Nama Anda, Web Developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="wrap" aria-label="Navigasi utama">
+    <a href="#home" class="logo">Desvara</a>
+    <ul class="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 aria-label="Desvara"><span><i>Desvara</i></span><span><i>Kamandaka</i></span></h1>
+      <p class="role">Web Developer &amp; UI Designer</p>
+      <p class="intro">Saya membangun website yang bersih, cepat, dan mudah digunakan untuk bisnis dan komunitas.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">Lihat proyek</a>
+        <a class="btn ghost" href="#contact">Hubungi saya</a>
+      </div>
+ </div>
+    <figure class="portrait">
+      <span class="portrait-empty"><br><small><img src="aman aja (2).jpeg" alt="Foto Desvara Kamandaka" width="500" height="500"></small></span>
+      
+    </figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About Me</h2>
+    <div class="about">
+      <div>
+        <p>Halo, saya Nama Anda, seorang web developer yang berbasis di Bogor, Indonesia. Saya senang mengubah ide menjadi tampilan yang rapi dan berfungsi dengan baik.</p>
+        <p>Saya percaya desain yang baik itu sederhana: mudah dipahami, nyaman dilihat, dan cepat dibuka di perangkat apa pun.</p>
+      </div>
+      <ul class="facts">
+        <li><span>Lokasi</span><span>Bogor, Indonesia</span></li>
+        <li><span>Pengalaman</span><span>3 tahun</span></li>
+        <li><span>Pendidikan</span><span>S1 Teknik Informatika</span></li>
+        <li><span>Status</span><span>Pelajar</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><div class="skill-top"><span>HTML  </span><span>90%</span></div><div class="bar"></b></div></div>
+      <div><div class="skill-top"><span>JavaScript</span><span>80%</span></div><div class="bar"></b></div></div>
+      <div><div class="skill-top"><span>Git &amp; GitHub</span><span>70%</span></div><div class="bar"></div></div>
+      <div><div class="skill-top"><span>CSS  </span><span>65%</span></div><div class="bar"></b></div></div>
+    </div>
+    <div class="tools"><span>Figma</span><span>VS Code</span><span>Node.js</span><span>Kiro</span></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <a class="project" href="https://desvararevou.vercel.app/">
+      <h3>To-Do-List</h3>
+      <div><p>dibuat untuk membantu pengguna mengatur aktivitas dan meningkatkan produktivitas sehari-hari.</p><div class="tags">HTML, CSS, JavaScript</div></div>
+      <span class="go">Lihat proyek</span>
+    </a>
+    <a class="project" href="https://webinkuirikel2.netlify.app">
+      <h3>Web inkuiri</h3>
+      <div><p>Ringkasan data / hasil pembelajaran</p><div class="tags">JavaScript, Chart.js</div></div>
+      <span class="go">Lihat proyek</span>
+    </a>
+   
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="contact">
+      <ul class="contact-list">
+        <li><small>Email</small><a href="mailto:kamandakaDesvara@gmail.com">kamandakaDesvara@gmail.com</a></li>
+        <li><small>WhatsApp</small><a href="https://wa.me/6295635007493" target="_blank" rel="noopener">+6295635007493</a></li>
+        <li><small>GitHub</small><a href="https://github.com/kamandakadesvara-droid" target="_blank" rel="noopener">github.com/kamandakadesvara-droid</a></li>
+        <li><small>Instagram</small><a href="https://www.instagram.com/desvara.k/" target="_blank" rel="noopener">@desvara.k</a></li>
+      </ul>
+      <form action="mailto:kamandakaDesvara@gmail.com?subject=Pesan%20dari%20website%20portofolio" method="post" enctype="text/plain">
+        <div><label for="n">Nama</label><input id="n" name="Nama" required></div>
+        <div><label for="e">Email</label><input id="e" name="Email" type="email" required></div>
+        <div><label for="m">Pesan</label><textarea id="m" name="Pesan" required></textarea></div>
+        <button class="btn primary" type="submit">Kirim pesan</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Nama Anda. Semua hak dilindungi.</div></footer>
+
+</body>
+</html>
